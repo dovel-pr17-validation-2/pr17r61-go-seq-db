@@ -19,7 +19,7 @@ require (
 	github.com/golang/mock v1.6.0
 	github.com/google/uuid v1.6.0
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.30.0
-	github.com/johannesboyne/gofakes3 v0.0.0-20260208201424-4c385a1f6a73
+	github.com/johannesboyne/gofakes3 v1.3.0
 	github.com/kkyr/fig v0.5.0
 	github.com/klauspost/compress v1.18.2
 	github.com/oklog/ulid/v2 v2.1.1
